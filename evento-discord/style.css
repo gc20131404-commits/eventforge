@@ -1,0 +1,154 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+body {
+  background: #0B0F19;
+  color: #E6EAF2;
+}
+
+.wrapper {
+  max-width: 1200px;
+  margin: auto;
+  padding: 60px 20px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+header h1 {
+  font-size: 42px;
+  background: linear-gradient(90deg, #4F8CFF, #00E0FF);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+header p {
+  opacity: 0.6;
+  margin-top: 10px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.panel {
+  background: #111726;
+  padding: 30px;
+  border-radius: 20px;
+  border: 1px solid #1C2333;
+  transition: 0.3s ease;
+}
+
+.panel:hover {
+  border-color: #2E3B5C;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+input, textarea {
+  width: 100%;
+  background: #0F1524;
+  border: 1px solid #1F2A44;
+  padding: 12px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  color: white;
+}
+
+textarea {
+  resize: none;
+  height: 90px;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.primary {
+  background: linear-gradient(90deg, #4F8CFF, #00E0FF);
+  color: #0B0F19;
+}
+
+.primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(0, 224, 255, 0.3);
+}
+
+.secondary {
+  background: transparent;
+  border: 1px solid #2E3B5C;
+  color: white;
+}
+
+.secondary:hover {
+  background: #1A2235;
+}
+
+.copy {
+  margin-top: 10px;
+  background: #1C2333;
+  color: white;
+}
+
+.card {
+  position: relative;
+  background: #0F1524;
+  padding: 25px;
+  border-radius: 20px;
+  border: 1px solid #1F2A44;
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+
+.card-glow {
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(0,224,255,0.15), transparent 60%);
+  animation: rotateGlow 8s linear infinite;
+}
+
+@keyframes rotateGlow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.card h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.card span {
+  display: block;
+  margin-top: 15px;
+  opacity: 0.7;
+}
+
+@media(max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

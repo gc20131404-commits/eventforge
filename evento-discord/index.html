@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>EventForge</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+<body>
+
+<div class="wrapper">
+
+  <header>
+    <h1>EventForge</h1>
+    <p>Ferramenta gratuita para criar eventos prontos para Discord.</p>
+  </header>
+
+  <main class="grid">
+
+    <section class="panel form-panel">
+      <h2>Detalhes do Evento</h2>
+
+      <input type="text" id="titulo" placeholder="Título do evento">
+      <textarea id="descricao" placeholder="Descrição do evento"></textarea>
+
+      <div class="row">
+        <input type="date" id="data">
+        <input type="time" id="hora">
+      </div>
+
+      <button class="primary" onclick="gerarEvento()">Gerar Evento</button>
+      <button class="secondary" onclick="baixarCard()">Baixar Card</button>
+    </section>
+
+    <section class="panel preview-panel">
+      <h2>Preview</h2>
+
+      <div class="card" id="cardEvento">
+        <div class="card-glow"></div>
+        <h3 id="cardTitulo">Título do Evento</h3>
+        <p id="cardDescricao">Descrição aparecerá aqui...</p>
+        <span id="cardData">Data e hora</span>
+      </div>
+
+      <textarea id="mensagem" readonly></textarea>
+      <button class="copy" onclick="copiarMensagem()">Copiar Mensagem</button>
+    </section>
+
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
